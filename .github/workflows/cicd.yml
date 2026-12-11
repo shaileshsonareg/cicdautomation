@@ -14,7 +14,7 @@ jobs:
     steps:
       # Step 0: Check Prerequisites
       - name: Check Prerequisites
-        run: echo "Checking Prerequisites Preparing Infra..."
+        run: ehco "Checking Prerequisites Preparing Infra..."
      
       # Step 1: Display message
       - name: Build Application
