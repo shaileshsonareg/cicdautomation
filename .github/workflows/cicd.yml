@@ -1,0 +1,25 @@
+
+name: Simple CI Pipeline
+
+# Trigger workflow on every push
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Display message
+      - name: Build Application
+        run: echo "Building Application..."
+
+      # Step 2: Run test
+      - name: Run Tests
+        run: echo "Running Tests..."
+
+      # Step 3: Verify build
+      - name: Build Success
+        run: echo "Build Completed Successfully!"
